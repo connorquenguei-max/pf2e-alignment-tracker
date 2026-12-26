@@ -1,0 +1,35 @@
+<div class="alignment-gm-container">
+  <div class="alignment-drop-zone">
+    <i class="fas fa-user-plus"></i> Arrastra aquí las hojas de personaje de tus jugadores
+  </div>
+
+  <div class="alignment-actor-list">
+    {{#each actors}}
+      <div class="actor-alignment-card" data-actor-id="{{this.id}}">
+        <div class="actor-header">
+          <img src="{{this.img}}" alt="{{this.name}}" />
+          <strong>{{this.name}}</strong>
+          <span class="coords">(X: {{this.x}}, Y: {{this.y}})</span>
+          <div class="header-actions">
+            <button type="button" class="reset-trail-btn" title="Fijar posición actual como inicio (borra rastro)"><i class="fas fa-flag"></i></button>
+            <button type="button" class="remove-actor-btn" title="Quitar de la lista"><i class="fas fa-times"></i></button>
+          </div>
+        </div>
+
+        <div class="alignment-inputs">
+          <label>Legal <input type="number" name="legal" value="0" min="0" /></label>
+          <label>Neutral <input type="number" name="neutral" value="0" min="0" /></label>
+          <label>Caótico <input type="number" name="caotico" value="0" min="0" /></label>
+          <label>Bueno <input type="number" name="bueno" value="0" min="0" /></label>
+          <label>Malo <input type="number" name="malo" value="0" min="0" /></label>
+        </div>
+
+        <button type="button" class="apply-alignment-btn">
+          <i class="fas fa-check"></i> Aplicar Cambio
+        </button>
+      </div>
+    {{else}}
+      <p class="empty-msg">Aún no hay personajes arrastrados.</p>
+    {{/each}}
+  </div>
+</div>
