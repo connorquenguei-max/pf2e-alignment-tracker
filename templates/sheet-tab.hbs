@@ -1,0 +1,35 @@
+<div class="alignment-sheet-container">
+  <div class="alignment-wheel-wrapper">
+    <img class="alignment-wheel-bg" src="{{wheelImg}}" alt="Alineamiento" />
+
+    <!-- Línea de recorrido en gris -->
+    <svg class="alignment-trail-svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+      {{#if hasHistory}}
+        <polyline points="{{svgPoints}}" fill="none" stroke="#888888" stroke-width="1.2" stroke-dasharray="2,1" opacity="0.85" />
+      {{/if}}
+      <circle cx="{{startPos.left}}" cy="{{startPos.top}}" r="1.8" fill="#666666" stroke="#ffffff" stroke-width="0.4" />
+    </svg>
+
+    <!-- Token actual del jugador -->
+    <div class="alignment-current-marker" style="left: {{currentPos.left}}%; top: {{currentPos.top}}%;" title="Posición actual">
+      <img src="{{tokenImg}}" alt="Token" />
+    </div>
+  </div>
+
+  <div class="deity-commune-panel">
+    {{#if deityName}}
+      <div class="deity-header">
+        <img src="{{deityImg}}" alt="{{deityName}}" />
+        <div>
+          <h3>{{deityName}}</h3>
+          <p>Habilidad Divina: <strong>{{skillLabel}}</strong></p>
+        </div>
+      </div>
+      <button type="button" class="roll-divine-skill-btn">
+        <i class="fas fa-praying-hands"></i> Comulgar con {{deityName}} ({{skillLabel}})
+      </button>
+    {{else}}
+      <p class="no-deity-msg">No tienes ninguna deidad seleccionada en tu hoja de personaje.</p>
+    {{/if}}
+  </div>
+</div>
