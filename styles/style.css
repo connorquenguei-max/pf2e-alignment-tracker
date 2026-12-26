@@ -1,0 +1,149 @@
+/* Pestaña de la hoja de personaje */
+.alignment-sheet-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 12px;
+}
+
+.alignment-wheel-wrapper {
+  position: relative;
+  width: 360px;
+  height: 360px;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.alignment-wheel-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: none;
+}
+
+.alignment-trail-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.alignment-current-marker {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  border: 2px solid #ffd700;
+  box-shadow: 0 0 6px #000;
+  overflow: hidden;
+  background: #111;
+}
+
+.alignment-current-marker img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+
+/* Panel de Deidad */
+.deity-commune-panel {
+  width: 360px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.08);
+  border: 1px solid #7a7971;
+  border-radius: 6px;
+}
+
+.deity-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.deity-header img {
+  width: 42px;
+  height: 42px;
+  border-radius: 4px;
+  border: 1px solid #444;
+}
+
+.roll-divine-skill-btn {
+  width: 100%;
+  padding: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Ventana del GM */
+.alignment-drop-zone {
+  border: 2px dashed #7a7971;
+  border-radius: 6px;
+  padding: 14px;
+  text-align: center;
+  margin-bottom: 12px;
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.actor-alignment-card {
+  border: 1px solid #7a7971;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.actor-alignment-card .actor-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.actor-alignment-card .actor-header img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.actor-alignment-card .header-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 4px;
+}
+
+.actor-alignment-card .header-actions button {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+}
+
+.alignment-inputs {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+
+.alignment-inputs input {
+  width: 100%;
+  text-align: center;
+}
+
+/* Resultados en el Chat */
+.pf2e-divine-outcome {
+  padding: 8px;
+  border-radius: 4px;
+  border-left: 4px solid #555;
+}
+.pf2e-divine-outcome.crit-success { border-color: #2e7d32; background: rgba(46, 125, 50, 0.12); }
+.pf2e-divine-outcome.success { border-color: #1565c0; background: rgba(21, 101, 192, 0.12); }
+.pf2e-divine-outcome.failure { border-color: #757575; background: rgba(117, 117, 117, 0.12); }
+.pf2e-divine-outcome.crit-failure { border-color: #c62828; background: rgba(198, 40, 40, 0.12); }
